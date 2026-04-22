@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoVision GIS | Zone B Dashboard</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="app">
+        <aside id="sidebar">
+            <header>
+                <h1>GeoVision</h1>
+                <p>Industrial Zone Monitoring</p>
+            </header>
+
+            <div class="search-box">
+                <input type="text" id="mapSearch" placeholder="Cari nama zona...">
+            </div>
+
+            <div id="feature-details" class="details-panel">
+                <div class="placeholder-text">
+                    Klik area pada peta untuk melihat detail wilayah.
+                </div>
+            </div>
+
+            <div class="footer-stats">
+                Active Layers: <span id="layer-count">1</span>
+            </div>
+        </aside>
+
+        <main id="map-container">
+            <div id="map"></div>
+            <div id="loader" class="loader-overlay">
+                <div class="spinner"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
